@@ -1,0 +1,25 @@
+name: Feature request
+description: Propose a narrowly scoped improvement.
+title: "feat: "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: What reusable problem is not covered by the current shared-profile contract?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed behavior
+      description: Include security boundaries, platform evidence, and why this belongs here rather than Hermes or Buzz core.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Invariants
+      options:
+        - label: The proposal preserves one canonical writable profile.
+          required: true
+        - label: The proposal does not weaken collision, credential, or publication safeguards.
+          required: true

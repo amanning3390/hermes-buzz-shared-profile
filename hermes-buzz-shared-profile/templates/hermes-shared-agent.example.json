@@ -1,0 +1,9 @@
+{
+  "id": "hermes-shared-agent",
+  "label": "Hermes (shared-agent)",
+  "command": "hermes",
+  "args": ["-p", "shared-agent", "acp"],
+  "env": {
+    "HERMES_ACP_SKIP_CONFIGURED_MCP": "1"
+  }
+}

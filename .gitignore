@@ -1,0 +1,46 @@
+# Secrets and live Hermes state
+.env
+.env.*
+!.env.example
+*credentials*.json
+!*.example.json
+auth.json
+state.db
+state.db-*
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db-wal
+*.db-shm
+*.log
+*.pem
+*.key
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+SOUL.md
+.hermes/
+memories/
+sessions/
+logs/
+backups/
+state-snapshots/
+*Application Support*/
+
+# App and local build state
+*.app/
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.venv/
+venv/
+dist/
+build/

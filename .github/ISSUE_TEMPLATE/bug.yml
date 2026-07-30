@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible, redacted defect.
+title: "bug: "
+labels: [bug]
+body:
+  - type: checkboxes
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed credentials, identities, local paths, profile state, databases, logs, and app-support data.
+          required: true
+        - label: This is not a security vulnerability; security reports use the private advisory flow.
+          required: true
+  - type: input
+    attributes:
+      label: Versions
+      description: Hermes, Buzz, Python, and macOS versions or source commits.
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Surface
+      options: [Hermes CLI/Desktop, Native Buzz gateway, Buzz Desktop ACP, Standalone buzz-acp]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: Minimal redacted steps, expected behavior, actual behavior, and exit status.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Qualified evidence
+      description: Relevant evidence IDs or manual gates; do not upgrade blocked/not-run status.
